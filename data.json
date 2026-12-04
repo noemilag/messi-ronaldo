@@ -1,11 +1,16 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-04",
   "since": "2026-10-24",
   "goals": {
     "m": 937,
-    "r": 987
+    "r": 988
   },
   "feed": [
+    [
+      "4 déc.",
+      "c",
+      "Ronaldo marque contre Al Qadsiah (Saudi Pro League). Il passe à 988 buts."
+    ],
     [
       "24 nov.",
       "c",
@@ -77,24 +82,24 @@
       }
     },
     "r": {
-      "date": "2026-11-28T12:15:00.000Z",
+      "date": "2026-12-04T17:30:00.000Z",
       "team": "Al-Nassr",
-      "opponent": "Al Hazem",
-      "home": false,
+      "opponent": "Al Qadsiah",
+      "home": true,
       "league": "Saudi Pro League",
       "score": "1-0",
       "result": "V",
       "stats": {
         "starter": true,
         "subbedIn": false,
-        "subbedOut": false,
-        "goals": 0,
+        "subbedOut": true,
+        "goals": 1,
         "assists": 0,
-        "shots": 3,
-        "shotsOn": 0,
+        "shots": 7,
+        "shotsOn": 2,
         "foulsSuffered": 0,
-        "foulsCommitted": 2,
-        "offsides": 2,
+        "foulsCommitted": 0,
+        "offsides": 0,
         "yellow": 0,
         "red": 0
       }
@@ -109,11 +114,11 @@
       "league": "Club Friendly"
     },
     "r": {
-      "date": "2026-12-04T17:30:00.000Z",
+      "date": "2026-12-08T16:00:00.000Z",
       "team": "Al-Nassr",
-      "opponent": "Al Qadsiah",
-      "home": true,
-      "league": "Saudi Pro League"
+      "opponent": "Al-Gharafa",
+      "home": false,
+      "league": "AFC Champions League Elite"
     }
   },
   "espnCounted": [
@@ -211,7 +216,8 @@
     "401933739",
     "401912584",
     "401933727",
-    "401900442"
+    "401900442",
+    "401900441"
   ],
   "check": {
     "date": "2026-12-04",
