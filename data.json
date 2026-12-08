@@ -114,11 +114,11 @@
       "league": "Club Friendly"
     },
     "r": {
-      "date": "2026-12-08T16:00:00.000Z",
+      "date": "2026-12-12T17:30:00.000Z",
       "team": "Al-Nassr",
-      "opponent": "Al-Gharafa",
-      "home": false,
-      "league": "AFC Champions League Elite"
+      "opponent": "Al Shabab",
+      "home": true,
+      "league": "Saudi Pro League"
     }
   },
   "espnCounted": [
