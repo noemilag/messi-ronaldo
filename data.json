@@ -82,24 +82,24 @@
       }
     },
     "r": {
-      "date": "2026-12-04T17:30:00.000Z",
+      "date": "2026-12-08T16:00:00.000Z",
       "team": "Al-Nassr",
-      "opponent": "Al Qadsiah",
-      "home": true,
-      "league": "Saudi Pro League",
-      "score": "1-0",
+      "opponent": "Al-Gharafa",
+      "home": false,
+      "league": "AFC Champions League Elite",
+      "score": "3-1",
       "result": "V",
       "stats": {
         "starter": true,
         "subbedIn": false,
-        "subbedOut": true,
-        "goals": 1,
+        "subbedOut": false,
+        "goals": 0,
         "assists": 0,
-        "shots": 7,
-        "shotsOn": 2,
+        "shots": 3,
+        "shotsOn": 0,
         "foulsSuffered": 0,
         "foulsCommitted": 0,
-        "offsides": 0,
+        "offsides": 1,
         "yellow": 0,
         "red": 0
       }
@@ -217,10 +217,11 @@
     "401912584",
     "401933727",
     "401900442",
-    "401900441"
+    "401900441",
+    "401912567"
   ],
   "check": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "ESPN",
     "calendar": true
   }
