@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "since": "2026-10-24",
   "goals": {
     "m": 937,
-    "r": 989
+    "r": 991
   },
   "feed": [
+    [
+      "16 déc.",
+      "c",
+      "Ronaldo s'offre un doublé contre Al Fayha (Saudi Pro League). Il passe à 991 buts."
+    ],
     [
       "12 déc.",
       "c",
@@ -87,25 +92,25 @@
       }
     },
     "r": {
-      "date": "2026-12-12T16:00:00.000Z",
+      "date": "2026-12-16T16:00:00.000Z",
       "team": "Al-Nassr",
-      "opponent": "Al Shabab",
-      "home": true,
+      "opponent": "Al Fayha",
+      "home": false,
       "league": "Saudi Pro League",
-      "score": "2-1",
+      "score": "4-2",
       "result": "V",
       "stats": {
         "starter": true,
         "subbedIn": false,
-        "subbedOut": true,
-        "goals": 1,
-        "assists": 1,
-        "shots": 3,
-        "shotsOn": 2,
+        "subbedOut": false,
+        "goals": 2,
+        "assists": 0,
+        "shots": 6,
+        "shotsOn": 3,
         "foulsSuffered": 0,
         "foulsCommitted": 1,
-        "offsides": 1,
-        "yellow": 1,
+        "offsides": 0,
+        "yellow": 0,
         "red": 0
       }
     }
@@ -119,11 +124,11 @@
       "league": "Club Friendly"
     },
     "r": {
-      "date": "2026-12-16T16:00:00.000Z",
+      "date": "2026-12-27T16:00:00.000Z",
       "team": "Al-Nassr",
-      "opponent": "Al Fayha",
-      "home": false,
-      "league": "Saudi Pro League"
+      "opponent": "Al Wasl",
+      "home": true,
+      "league": "AFC Champions League Elite"
     }
   },
   "espnCounted": [
@@ -224,7 +229,8 @@
     "401900442",
     "401900441",
     "401912567",
-    "401900858"
+    "401900858",
+    "401900852"
   ],
   "check": {
     "date": "2026-12-16",
