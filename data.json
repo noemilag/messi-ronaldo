@@ -124,11 +124,11 @@
       "league": "Club Friendly"
     },
     "r": {
-      "date": "2026-12-27T16:00:00.000Z",
+      "date": "2027-01-01T16:30:00.000Z",
       "team": "Al-Nassr",
-      "opponent": "Al Wasl",
+      "opponent": "Al Hilal",
       "home": true,
-      "league": "AFC Champions League Elite"
+      "league": "Saudi Pro League"
     }
   },
   "espnCounted": [
@@ -230,7 +230,8 @@
     "401900441",
     "401912567",
     "401900858",
-    "401900852"
+    "401900852",
+    "401912622"
   ],
   "check": {
     "date": "2026-12-27",
