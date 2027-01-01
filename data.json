@@ -92,23 +92,23 @@
       }
     },
     "r": {
-      "date": "2026-12-16T16:00:00.000Z",
+      "date": "2027-01-01T16:30:00.000Z",
       "team": "Al-Nassr",
-      "opponent": "Al Fayha",
-      "home": false,
+      "opponent": "Al Hilal",
+      "home": true,
       "league": "Saudi Pro League",
-      "score": "4-2",
-      "result": "V",
+      "score": "0-1",
+      "result": "D",
       "stats": {
         "starter": true,
         "subbedIn": false,
-        "subbedOut": false,
-        "goals": 2,
+        "subbedOut": true,
+        "goals": 0,
         "assists": 0,
         "shots": 6,
-        "shotsOn": 3,
+        "shotsOn": 2,
         "foulsSuffered": 0,
-        "foulsCommitted": 1,
+        "foulsCommitted": 0,
         "offsides": 0,
         "yellow": 0,
         "red": 0
@@ -231,7 +231,8 @@
     "401912567",
     "401900858",
     "401900852",
-    "401912622"
+    "401912622",
+    "401900840"
   ],
   "check": {
     "date": "2027-01-01",
