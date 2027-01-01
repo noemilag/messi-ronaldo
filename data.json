@@ -124,10 +124,10 @@
       "league": "Club Friendly"
     },
     "r": {
-      "date": "2027-01-01T16:30:00.000Z",
+      "date": "2027-01-07T16:30:00.000Z",
       "team": "Al-Nassr",
-      "opponent": "Al Hilal",
-      "home": true,
+      "opponent": "Al Fateh",
+      "home": false,
       "league": "Saudi Pro League"
     }
   },
